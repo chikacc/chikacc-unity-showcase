@@ -1,6 +1,16 @@
 {
   "enableLockFile": false,
+  "scopedRegistries": [
+    {
+      "name": "OpenUPM",
+      "url": "https://package.openupm.com",
+      "scopes": [
+        "com.github-glitchenzo"
+      ]
+    }
+  ],
   "dependencies": {
+    "com.github-glitchenzo.nugetforunity": "4.5.0",
     "com.unity.addressables": "2.8.0",
     "com.unity.ide.rider": "3.0.38",
     "com.unity.inputsystem": "1.17.0",

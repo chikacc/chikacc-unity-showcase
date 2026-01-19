@@ -1,0 +1,8 @@
+﻿{
+  "name": "Chikacc.Showcase.Mvp",
+  "rootNamespace": "Chikacc.Showcase.Mvp",
+  "references": [
+    "System.Runtime.CompilerServices",
+    "Unity.TextMeshPro"
+  ]
+}

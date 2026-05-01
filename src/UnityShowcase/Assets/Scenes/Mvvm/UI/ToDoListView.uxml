@@ -1,0 +1,13 @@
+<UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="project://database/Assets/Scenes/Mvvm/UI/ToDoListView/StyleSheet.uss" />
+    <ui:VisualElement name="dialogue-canvas">
+        <ui:VisualElement name="content-container">
+            <ui:TextElement name="content" text="{Content}" />
+            <ui:TextElement name="speaker-name" text="{Speaker Name}" />
+        </ui:VisualElement>
+        <ui:VisualElement name="actions">
+            <ui:Button name="previous-button" text="PREV" />
+            <ui:Button name="next-button" text="NEXT" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</UXML>

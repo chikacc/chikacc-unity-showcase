@@ -1,0 +1,54 @@
+* {
+  font-size: 32px;
+  -unity-font-definition: url("project://database/Assets/UI/Fonts/Satoshi-Black.otf");
+}
+
+:root {
+  align-items: center;
+  justify-content: flex-end;
+}
+
+#dialogue-canvas {
+  margin: 32px;
+  min-width: 90%;
+  min-height: 30%;
+}
+
+#dialogue-canvas #content-container {
+  flex: 1;
+}
+
+#dialogue-canvas #speaker-name {
+  position: absolute;
+  padding: 4px;
+  top: -32px;
+  left: 16px;
+  color: rgb(42, 31, 31);
+  background-color: rgb(175, 163, 137);
+}
+
+#dialogue-canvas #content {
+  flex: 1;
+  padding: 48px;
+  color: rgb(209, 205, 196);
+  background-color: rgb(42, 31, 31);
+}
+
+#dialogue-canvas #actions {
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+#dialogue-canvas #actions Button {
+  margin: 8px;
+  padding: 4px;
+  color: rgb(42, 31, 31);
+  background-color: rgb(175, 163, 137);
+  border-width: 0;
+  transition: background-color 0.1s Ease;
+}
+
+#dialogue-canvas #actions Button:active {
+  background-color: rgb(136, 127, 106);
+  transition: background-color 0.1s Ease;
+}

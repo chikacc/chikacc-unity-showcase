@@ -1,5 +1,5 @@
 <UXML xmlns:ui="UnityEngine.UIElements">
-    <Style src="project://database/Assets/Mvp/UI/UIToolkitDialogueView/StyleSheet.uss" />
+    <Style src="project://database/Assets/Scenes/Mvp/UI/DialogueView/StyleSheet.uss" />
     <ui:VisualElement name="dialogue-canvas">
         <ui:VisualElement name="content-container">
             <ui:TextElement name="content" text="{Content}" />
